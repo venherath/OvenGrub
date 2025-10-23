@@ -84,7 +84,7 @@ main {
     margin: 2rem 0;
 }
 
-.cake-img {
+.cake-img, .pudding-img {
     max-width: 100%;
     height: auto;
     border-radius: 10px;
@@ -124,11 +124,21 @@ main {
     color: #555;
 }
 
-.ingredients, .instructions {
+.recipe-description {
+    font-style: italic;
+    text-align: center;
+    margin: 1.5rem 0;
+    padding: 1rem;
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    border-radius: 8px;
+    border-left: 4px solid #4a7c59;
+}
+
+.ingredients, .instructions, .recipe-tips {
     margin: 2rem 0;
 }
 
-.ingredients h4, .instructions h4 {
+.ingredients h4, .instructions h4, .recipe-tips h4 {
     color: #2c5530;
     font-size: 1.3rem;
     margin-bottom: 1rem;
@@ -136,11 +146,11 @@ main {
     padding-left: 0.5rem;
 }
 
-.ingredients ul, .instructions ol {
+.ingredients ul, .instructions ol, .recipe-tips ul {
     margin-left: 1.5rem;
 }
 
-.ingredients li, .instructions li {
+.ingredients li, .instructions li, .recipe-tips li {
     margin-bottom: 0.5rem;
     padding-left: 0.5rem;
 }
@@ -151,6 +161,17 @@ main {
 
 .instructions li {
     margin-bottom: 1rem;
+}
+
+.recipe-tips {
+    background: #fff9e6;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid #ffd700;
+}
+
+.recipe-tips h4 {
+    border-left: 4px solid #ffd700;
 }
 
 /* Sidebar styles */
@@ -171,6 +192,7 @@ main {
 
 .sidebar ul {
     list-style: none;
+    margin-bottom: 2rem;
 }
 
 .sidebar li {
@@ -189,6 +211,35 @@ main {
 
 .sidebar li:last-child {
     border-bottom: none;
+}
+
+.sidebar a {
+    color: inherit;
+    text-decoration: none;
+    display: block;
+}
+
+.sidebar a.active {
+    color: #4a7c59;
+    font-weight: bold;
+}
+
+.nutrition-info {
+    background: #f0f7f0;
+    padding: 1rem;
+    border-radius: 8px;
+    border-left: 4px solid #4a7c59;
+}
+
+.nutrition-info h4 {
+    color: #2c5530;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.nutrition-info p {
+    font-size: 0.9rem;
+    color: #666;
 }
 
 /* Footer styles */
@@ -258,6 +309,10 @@ footer p {
     
     .recipe-title {
         font-size: 1.5rem;
+    }
+    
+    .recipe-meta {
+        padding: 0.8rem;
     }
 }
 
